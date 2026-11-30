@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"As you get older, learn never to trust a fart."
+"Don't give to others advice which you wouldn't follow."
 ```
 
 ### Background 💪
