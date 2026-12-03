@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Just because you are offended, doesn't mean you are right."
+"Giving someone a hug can be mutually rewarding. Try to give at least one hug a day to someone."
 ```
 
 ### Background 💪
