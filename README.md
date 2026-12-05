@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Don't burn bridges."
+"Sometimes it's best to ignore other people's advice."
 ```
 
 ### Background 💪
