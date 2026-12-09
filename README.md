@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"True happiness always resides in the quest."
+"To improve productivity, always have a shittier task to put off."
 ```
 
 ### Background 💪
