@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Look people in the eye."
+"Don't wear clean trousers when walking your dog in the park."
 ```
 
 ### Background 💪
