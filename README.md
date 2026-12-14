@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Accept advice."
+"What could you increase? What could you reduce?"
 ```
 
 ### Background 💪
