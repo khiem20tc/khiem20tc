@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"What could you increase? What could you reduce?"
+"Smile and the world smiles with you. Frown and you're on your own."
 ```
 
 ### Background 💪
