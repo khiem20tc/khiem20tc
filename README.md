@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Identify sources of happiness."
+"Don't give a speech. Put on a show."
 ```
 
 ### Background 💪
