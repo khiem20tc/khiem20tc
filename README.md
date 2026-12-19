@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Don't give a speech. Put on a show."
+"Be brave. Even if you're not, pretend to be. No one can tell the difference."
 ```
 
 ### Background 💪
