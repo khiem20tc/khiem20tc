@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Smile and the world smiles with you. Frown and you're on your own."
+"Don't try and bump start a motorcycle on an icy road."
 ```
 
 ### Background 💪
