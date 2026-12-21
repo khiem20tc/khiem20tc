@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Never regret. If it's good, it's wonderful. If it's bad, it's experience."
+"Walking is a perfectly valid solution to traffic congestion problems."
 ```
 
 ### Background 💪
