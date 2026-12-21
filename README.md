@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Don't ever name files or folders using the word "Final"."
+"Never regret. If it's good, it's wonderful. If it's bad, it's experience."
 ```
 
 ### Background 💪
