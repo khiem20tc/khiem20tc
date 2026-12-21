@@ -79,11 +79,11 @@ Here are some ideas to get you started:
 # My recent blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Kỷ nguyên AI: Tản mạn về tương lai](https://kevinbkdev.vercel.app/blog/ai-future)
 - [Chuyện mất FB và identity crisis](https://kevinbkdev.vercel.app/blog/identity-crisis)
 - [Everything about Grule Engine](https://kevinbkdev.vercel.app/blog/grule-engine)
 - [What’s going on with Blockchain in 2026?](https://kevinbkdev.vercel.app/blog/blockchain-2025)
 - [I was hacked 2,500$ from hot wallets](https://kevinbkdev.vercel.app/blog/crypto-hack)
-- [what crypto VCs actually want in founders &lpar;but won&#39;t tell you&rpar;](https://kevinbkdev.vercel.app/blog/crypto-vc)
 <!-- BLOG-POST-LIST:END -->
 
 <br />
