@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Tell it like it is."
+"Always seek out advice or opinions when making a decision."
 ```
 
 ### Background 💪
