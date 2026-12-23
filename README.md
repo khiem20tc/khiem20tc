@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Always seek out advice or opinions when making a decision."
+"Don't eat anything your grandparents wouldn't recognise as food."
 ```
 
 ### Background 💪
