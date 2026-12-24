@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Don't eat anything your grandparents wouldn't recognise as food."
+"When painting a room, preparation is key. The actual painting should account for about 40% of the work."
 ```
 
 ### Background 💪
