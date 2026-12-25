@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"When something goes wrong in life, just shout "plot twist!" and carry on."
+"For every complex problem there is an answer that is clear, simple, and wrong."
 ```
 
 ### Background 💪
