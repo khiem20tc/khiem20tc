@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Always block trolls."
+"Eat food. Not too much, mostly plants."
 ```
 
 ### Background 💪
