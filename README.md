@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"Don't always rely on your comforts."
+"If you get stuck, try doing the opposite of what the solution requires."
 ```
 
 ### Background 💪
