@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"If you get stuck, try doing the opposite of what the solution requires."
+"Don't try and bump start a motorcycle on an icy road."
 ```
 
 ### Background 💪
