@@ -9,7 +9,7 @@ aka **@kevinbkdev**
 ### 💭 Random Quote of the Day
 
 ```
-"When something goes wrong in life, just shout "plot twist!" and carry on."
+"Your smile could make someone's day, don't forget to wear it."
 ```
 
 ### Background 💪
